@@ -5,7 +5,7 @@
   <version>0.0.1-SNAPSHOT</version>
   <packaging>war</packaging>
   <properties>
-		<wicket.version>1.4.23</wicket.version>
+		<wicket.version>8.20.0</wicket.version>
 		<slf4j.version>1.5.11</slf4j.version>
 	</properties>
 	<dependencies>
